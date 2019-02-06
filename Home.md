@@ -14,6 +14,10 @@ The Data-Node enables a company to record transactions and perform administrativ
 
 See the installation page of Indigo (https://github.com/ledgable/indigo/wiki/Installation) for detailed guide on preparing your system for the XSCRO data node
 
+# Where can I deploy this?
+
+Ledgable uses "Digital Ocean" (https://digitalocean.com) for its service infrastructure. To get a credit, use the following URL https://m.do.co/c/3d1783934676
+
 # Requirements
 
 You should have the following knowledge or know-how to proceed with deployment
