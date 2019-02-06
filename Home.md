@@ -24,6 +24,9 @@ You should have the following knowledge or know-how to proceed with deployment
 - Experience with TLS/SSL
 - Experience with TCP/IP socket communications
 
+# Notice
+
+Do not place the service on a public accessible interface unless you have configured and "secured" the installation - Doing so will enable rouge actors to publish changes to your chain without your consent
 
 # Liability Waiver
 
