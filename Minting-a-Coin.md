@@ -77,3 +77,8 @@ Calling the function for the balance (shown above)
 Would return
 
 `{"status": 1, "ownerid": "fred", "volume": 1000000}`
+
+In the example shown above, "fred" would be the business identifier since this is a minted token
+
+Minting more coins will increase "freds" balance although they would be separate tokens
+
