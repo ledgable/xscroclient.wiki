@@ -36,4 +36,42 @@ will return a set of transactions
 
 {"status": 1, "chainid": "1234", "data": [{"$class": "7ecfc5c1acff4763b59e71379634ff5b", "$id": 1, "$time": 1549406596, "additional": "Token Minted", "id_parent": "0", "id_recipient": "Fred", "id_transaction": "9999", "token_price": 0.0, "uid": "898989898", "volume": 1000000.0}]}
 
+HOWEVER the transaction has not been committed to the account database
 
+Calling the function
+
+`curl -v -X get http://127.0.0.1:8080/api/<CHAINID>/balance/owner/<RECIPIENT>`
+
+returns the balance
+
+In the example (at this point prior to acknowledgment)
+
+`curl -v -X get http://127.0.0.1:8080/api/1234/balance/owner/fred`
+
+Would return
+
+`{"status": 1, "ownerid": "fred", "volume": 0}`
+
+To acknowledge the transaction and commit this to the store
+
+`curl -v -X get http://127.0.0.1:8080/api/<CHAINID>/ack/<TRANSID>/1`
+
+returns
+
+`{"status": 1, "chainid": "<CHAINID>", "transactionid": "<TRANSID>"}`
+
+In the example
+
+`curl -v -X get http://127.0.0.1:8080/api/1234/ack/898989898/1`
+
+returns
+
+`{"status": 1, "chainid": "1234", "transactionid": "898989898"}`
+
+Calling the function for the balance (shown above) 
+
+`curl -v -X get http://127.0.0.1:8080/api/1234/balance/owner/fred`
+
+Would return
+
+`{"status": 1, "ownerid": "fred", "volume": 1000000}`
