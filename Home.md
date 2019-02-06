@@ -13,3 +13,18 @@ The Data-Node enables a company to record transactions and perform administrativ
 # How do I deploy XSCRO
 
 See the installation page of Indigo (https://github.com/ledgable/indigo/wiki/Installation) for detailed guide on preparing your system for the XSCRO data node
+
+# Requirements
+
+You should have the following knowledge or know-how to proceed with deployment
+
+- Experience with LINUX/UNIX environments & well-known security policies
+- Experience with APT (Package Manager)
+- Experience with PYTHON and PIP (Python Package Installer)
+- Experience with TLS/SSL
+- Experience with TCP/IP socket communications
+
+
+# Liability Waiver
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
