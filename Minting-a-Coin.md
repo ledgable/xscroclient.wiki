@@ -1,4 +1,4 @@
-# Minting a coin
+# Minting a Coin
 
 All transactions require a pool of tokens from which to transfer to recipients. The initial creation of this pool is known as "MINTING". It is possible to MINT tokens for different purposes however this is discussed at a later point.
 
