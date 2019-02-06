@@ -44,6 +44,8 @@ Calling the function
 
 returns the balance
 
+`{"status": 1, "ownerid": "<RECIPIENT>", "volume": <BALANCE>}`
+
 In the example (at this point prior to acknowledgment)
 
 `curl -v -X get http://127.0.0.1:8080/api/1234/balance/owner/fred`
