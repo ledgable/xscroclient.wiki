@@ -9,26 +9,33 @@ An example - to check chain "1234" is accessible on the system running at 127.0.
 # Endpoints
 
 `[GET] /api/<chainid>/check`
+
 Check access to chain
 
 `[GET] /api/<chainid>/enumerate/<tokenid>`
+
 Enumerate the path to a token
 
 `[PUT] /api/<chainid>/mint/<transid>/<volume>/<recipientid>/<price>`
+
 Create a new token – Effectively creating the token from ether (or sender “0”)
 
 `[GET] /api/<chainid>/buy/<tokenid>/<transid>/<volume>/<recipientid>/<price>`
+
 “Purchase” a coin – the origin uses a token already defined (as a result there is no requirement to specify the sender). Price enables for account auditing
 
 `[GET] /api/<chainid>/destroy/<tokenid>/<transid>/<volume>`
+
 Destroy a token effectively transferring the token to the ether (destination recipient “0”)
 
 `[GET] /api/<chainid>/children/<tokenid>`
+
 Get tokens where the origin is tokenid
 
 `[GET] /api/<chainid>/list/<mode>/<argid>`
 
 `[GET] /api/<chainid>/open/transactions`
+
 Get all transactions where no acknowledgement has been received within the last 7 days
 
 `[GET] /api/<chainid>/ack/<transactionid>/<code>`
