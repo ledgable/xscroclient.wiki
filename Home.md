@@ -16,7 +16,7 @@ See the installation page of Indigo (https://github.com/ledgable/indigo/wiki/Ins
 
 # Where can I deploy this?
 
-Ledgable uses "Digital Ocean" (https://digitalocean.com) for its service infrastructure. To get a credit, use the following URL https://m.do.co/c/3d1783934676
+Ledgable uses "Digital Ocean" (https://digitalocean.com) for its service infrastructure. To get a $100 credit, use the following URL https://m.do.co/c/3d1783934676
 
 # Requirements
 
