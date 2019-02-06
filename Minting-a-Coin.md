@@ -34,7 +34,7 @@ In the example
 
 will return a set of transactions
 
-{"status": 1, "chainid": "1234", "data": [{"$class": "7ecfc5c1acff4763b59e71379634ff5b", "$id": 1, "$time": 1549406596, "additional": "Token Minted", "id_parent": "0", "id_recipient": "Fred", "id_transaction": "9999", "token_price": 0.0, "uid": "898989898", "volume": 1000000.0}]}
+`{"status": 1, "chainid": "1234", "data": [{"$class": "7ecfc5c1acff4763b59e71379634ff5b", "$id": 1, "$time": 1549406596, "additional": "Token Minted", "id_parent": "0", "id_recipient": "Fred", "id_transaction": "9999", "token_price": 0.0, "uid": "898989898", "volume": 1000000.0}]}`
 
 HOWEVER the transaction has not been committed to the account database
 
