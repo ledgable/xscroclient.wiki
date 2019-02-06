@@ -11,7 +11,9 @@ This will start an instance of the service with the information to connect to Le
 `EXAMPLE EMAIL
 
 DEVICEID = 12345
+
 CHAINID = 56789
+
 USERNAME = joebloggs
 `
 
