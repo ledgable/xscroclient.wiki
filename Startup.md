@@ -22,4 +22,3 @@ For security reasons, these details are required to sent via email
 Note you require an active DATANODE with either a yearly or ENTERPRISE subscription
 
 Shortly after receipt, the CHAIN will then be updated with the record definitions for XSCRO_TRANSACTION and XSCRO_TRANSACTION_ACK - You will then receive a confirmation email that the action has been performed
-
