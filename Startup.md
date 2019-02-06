@@ -8,7 +8,6 @@ To start the service at the command prompt (in the xscro directory) type
 
 This will start an instance of the service with the information to connect to Ledgable and download the configuration. Note that you require to send an email to connect@xscro.com providing your USERNAME, DEVICEID and CHAINID of the system to run XSCRO's datanode service
 
-`EXAMPLE EMAIL`
 `DEVICEID = 12345`
 `CHAINID = 56789`
 `USERNAME = joebloggs`
