@@ -82,3 +82,8 @@ In the example shown above, "fred" would be the business identifier since this i
 
 Minting more coins will increase "freds" balance although they would be separate tokens
 
+# Notes
+
+Minting and confirming an action results in 2 transactions in the chain - The initial transaction and then the process of confirmation
+
+An attempt to Mint, Transfer and then Ack the Mint will fail as the transfer looks at the balance of the origin coin. Since this is not committed, the coin technically has value 0 and the transfer will be declined on insufficient funds
