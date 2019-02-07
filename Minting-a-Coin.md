@@ -8,7 +8,7 @@ To mint a new token, execute the following command (given that the prerequisites
 
 The response returned should be
 
-`{"status": 1, "chainid": "<CHAINID>", "transactionid": "<TRANSID>"}`
+`{"status": 1, "token": "<TOKEN>"}`
 
 So as an example
 
@@ -18,7 +18,7 @@ Will give 1,000,00 tokens to "Fred" with the cost at "0.0" for each token record
 
 The response returned will be
 
-`{"status": 1, "chainid": "1234", "transactionid": "898989898"}`
+`{"status": 1, "token": "anewtoken"}`
 
 To show open transactions
 
