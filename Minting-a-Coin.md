@@ -18,7 +18,7 @@ Will give 1,000,00 tokens to "Fred" with the cost at "0.0" for each token record
 
 The response returned will be
 
-`{"status": 1, "token": "anewtoken"}`
+`{"status": 1, "token": "898989898"}`
 
 To show open transactions
 
@@ -26,7 +26,7 @@ To show open transactions
 
 returns
 
-`{"status": 1, "chainid": "<CHAINID>", "data": [{"$class": "7ecfc5c1acff4763b59e71379634ff5b", "$id": 1, "$time": <EPOCH>, "additional": "Token Minted", "id_parent": "0", "id_recipient": "<RECIPIENT>", "id_transaction": "<INTTRANSID>", "token_price": <PRICE>, "uid": "<TRANSID>", "volume": <VOLUME>}]}`
+`{"status": 1, "chainid": "<CHAINID>", "data": [{"$class": "7ecfc5c1acff4763b59e71379634ff5b", "$id": 1, "$time": <EPOCH>, "additional": "Token Minted", "id_parent": "0", "id_recipient": "<RECIPIENT>", "id_transaction": "<TRANSID>", "token_price": <PRICE>, "uid": "<TOKENID>", "volume": <VOLUME>}]}`
 
 In the example
 
