@@ -14,10 +14,10 @@ returns
 
 In the example
 
-`curl -v -X get http://127.0.0.1:8080/api/1234/buy/anewtoken/4567/10.0/sam/0.0`
+`curl -v -X get http://127.0.0.1:8080/api/1234/buy/898989898/4567/10.0/sam/0.0`
 
 returns
 
-`{"status": 1, "token": "achildtoken"}`
+`{"status": 1, "token": "64839943"}`
 
 Note transferring (or buying) a token with recipient 0 is equivalent to destroying the number of tokens (defined by volume)
