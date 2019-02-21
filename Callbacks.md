@@ -1,6 +1,6 @@
 # Callback functionality
 
-XSCRO implements a "WATCHER" interface where an address is monitored (either on ERC20 or Ledgable). When the interface is triggered, a callback is initiated to the designated URL with a payload containing the transaction.
+XSCRO implements a "WATCHER" interface where an address is monitored (either on ERC20, DASH or Ledgable). When the interface is triggered, a callback is initiated to the designated URL with a payload containing the transaction.
 
 The callback interface (example implementation shown below) can be viewed below (this implementation is shown in XSCRO/LEDGABLE format).
 
