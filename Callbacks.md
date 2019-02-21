@@ -2,7 +2,9 @@
 
 `@endpoint(1, False, True, None, "post", "^/watchtest", "check watcher works")`
 `def checkWatcher(self, postData=None, appVars=None, person=None):`
+
 `# code something here !!!`
+
 `return FunctionResponse(HTTP_OK, TYPE_JSON, {})`
 
 
