@@ -7,9 +7,9 @@ The callback interface (example implementation shown below) can be viewed below 
     @endpoint(1, False, True, None, "post", "^/callbackwatcher", "check watcher works")
     def callBackWatcher(self, postData=None, appVars=None, person=None):
     
-    # code something here !!!
+        # code something here !!!
     
-    return FunctionResponse(HTTP_OK, TYPE_JSON, {})
+        return FunctionResponse(HTTP_OK, TYPE_JSON, {})
 
 Similar endpoints can be developed using alternate languages.
 
